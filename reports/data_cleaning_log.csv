@@ -1,0 +1,6 @@
+Step,Decision
+Missing Value Analysis,Calculated Missing %
+Employment Anomaly Fix,365243 replaced with NaN
+Drop High Missing Columns,Columns >70% missing removed
+Income Outlier Removal,IQR Method Applied
+Feature Engineering,Risk Ratios Created
