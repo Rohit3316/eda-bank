@@ -1,0 +1,347 @@
+
+  <div id="df-e851d08d-0a63-4f2e-b4d4-ccf85928aff5" class="colab-df-container">
+    <div>
+<style scoped>
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+</style>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>mean</th>
+      <th>std</th>
+      <th>min</th>
+      <th>25%</th>
+      <th>50%</th>
+      <th>75%</th>
+      <th>max</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>SK_ID_PREV</th>
+      <td>703110.0</td>
+      <td>1.922188e+06</td>
+      <td>533309.232220</td>
+      <td>1.000001e+06</td>
+      <td>1.459670e+06</td>
+      <td>1.922755e+06</td>
+      <td>2.384220e+06</td>
+      <td>2.845382e+06</td>
+    </tr>
+    <tr>
+      <th>SK_ID_CURR</th>
+      <td>703110.0</td>
+      <td>2.783039e+05</td>
+      <td>102827.789878</td>
+      <td>1.000010e+05</td>
+      <td>1.892722e+05</td>
+      <td>2.785620e+05</td>
+      <td>3.675450e+05</td>
+      <td>4.562550e+05</td>
+    </tr>
+    <tr>
+      <th>AMT_ANNUITY</th>
+      <td>547666.0</td>
+      <td>1.581718e+04</td>
+      <td>14681.430944</td>
+      <td>0.000000e+00</td>
+      <td>6.278400e+03</td>
+      <td>1.123108e+04</td>
+      <td>2.037262e+04</td>
+      <td>4.180581e+05</td>
+    </tr>
+    <tr>
+      <th>AMT_APPLICATION</th>
+      <td>703110.0</td>
+      <td>1.733549e+05</td>
+      <td>289713.044001</td>
+      <td>0.000000e+00</td>
+      <td>1.930500e+04</td>
+      <td>7.070175e+04</td>
+      <td>1.800000e+05</td>
+      <td>4.237875e+06</td>
+    </tr>
+    <tr>
+      <th>AMT_CREDIT</th>
+      <td>703110.0</td>
+      <td>1.938339e+05</td>
+      <td>315592.041343</td>
+      <td>0.000000e+00</td>
+      <td>2.441250e+04</td>
+      <td>7.977150e+04</td>
+      <td>2.102254e+05</td>
+      <td>4.104351e+06</td>
+    </tr>
+    <tr>
+      <th>AMT_DOWN_PAYMENT</th>
+      <td>330736.0</td>
+      <td>6.686373e+03</td>
+      <td>20206.639359</td>
+      <td>-9.000000e-01</td>
+      <td>0.000000e+00</td>
+      <td>1.660500e+03</td>
+      <td>7.758000e+03</td>
+      <td>2.150100e+06</td>
+    </tr>
+    <tr>
+      <th>AMT_GOODS_PRICE</th>
+      <td>542709.0</td>
+      <td>2.246187e+05</td>
+      <td>311841.835512</td>
+      <td>0.000000e+00</td>
+      <td>5.025150e+04</td>
+      <td>1.102050e+05</td>
+      <td>2.295000e+05</td>
+      <td>4.237875e+06</td>
+    </tr>
+    <tr>
+      <th>HOUR_APPR_PROCESS_START</th>
+      <td>703109.0</td>
+      <td>1.248479e+01</td>
+      <td>3.332857</td>
+      <td>0.000000e+00</td>
+      <td>1.000000e+01</td>
+      <td>1.200000e+01</td>
+      <td>1.500000e+01</td>
+      <td>2.300000e+01</td>
+    </tr>
+    <tr>
+      <th>NFLAG_LAST_APPL_IN_DAY</th>
+      <td>703109.0</td>
+      <td>9.963647e-01</td>
+      <td>0.060184</td>
+      <td>0.000000e+00</td>
+      <td>1.000000e+00</td>
+      <td>1.000000e+00</td>
+      <td>1.000000e+00</td>
+      <td>1.000000e+00</td>
+    </tr>
+    <tr>
+      <th>RATE_DOWN_PAYMENT</th>
+      <td>330736.0</td>
+      <td>7.969213e-02</td>
+      <td>0.107858</td>
+      <td>-1.369340e-05</td>
+      <td>0.000000e+00</td>
+      <td>5.181071e-02</td>
+      <td>1.089091e-01</td>
+      <td>9.897399e-01</td>
+    </tr>
+    <tr>
+      <th>RATE_INTEREST_PRIMARY</th>
+      <td>2513.0</td>
+      <td>1.888259e-01</td>
+      <td>0.087188</td>
+      <td>3.478125e-02</td>
+      <td>1.607163e-01</td>
+      <td>1.891363e-01</td>
+      <td>1.933299e-01</td>
+      <td>1.000000e+00</td>
+    </tr>
+    <tr>
+      <th>RATE_INTEREST_PRIVILEGED</th>
+      <td>2513.0</td>
+      <td>7.754125e-01</td>
+      <td>0.100108</td>
+      <td>3.731501e-01</td>
+      <td>7.156448e-01</td>
+      <td>8.350951e-01</td>
+      <td>8.525370e-01</td>
+      <td>1.000000e+00</td>
+    </tr>
+    <tr>
+      <th>DAYS_DECISION</th>
+      <td>703109.0</td>
+      <td>-8.848177e+02</td>
+      <td>780.381832</td>
+      <td>-2.922000e+03</td>
+      <td>-1.310000e+03</td>
+      <td>-5.850000e+02</td>
+      <td>-2.820000e+02</td>
+      <td>-2.000000e+00</td>
+    </tr>
+    <tr>
+      <th>SELLERPLACE_AREA</th>
+      <td>703109.0</td>
+      <td>3.203926e+02</td>
+      <td>8422.782686</td>
+      <td>-1.000000e+00</td>
+      <td>-1.000000e+00</td>
+      <td>4.000000e+00</td>
+      <td>8.900000e+01</td>
+      <td>4.000000e+06</td>
+    </tr>
+    <tr>
+      <th>CNT_PAYMENT</th>
+      <td>547669.0</td>
+      <td>1.591834e+01</td>
+      <td>14.433587</td>
+      <td>0.000000e+00</td>
+      <td>6.000000e+00</td>
+      <td>1.200000e+01</td>
+      <td>2.400000e+01</td>
+      <td>8.400000e+01</td>
+    </tr>
+    <tr>
+      <th>DAYS_FIRST_DRAWING</th>
+      <td>422722.0</td>
+      <td>3.425253e+05</td>
+      <td>88344.765198</td>
+      <td>-2.921000e+03</td>
+      <td>3.652430e+05</td>
+      <td>3.652430e+05</td>
+      <td>3.652430e+05</td>
+      <td>3.652430e+05</td>
+    </tr>
+    <tr>
+      <th>DAYS_FIRST_DUE</th>
+      <td>422722.0</td>
+      <td>1.367229e+04</td>
+      <td>72086.312379</td>
+      <td>-2.892000e+03</td>
+      <td>-1.630000e+03</td>
+      <td>-8.310000e+02</td>
+      <td>-4.100000e+02</td>
+      <td>3.652430e+05</td>
+    </tr>
+    <tr>
+      <th>DAYS_LAST_DUE_1ST_VERSION</th>
+      <td>422722.0</td>
+      <td>3.332773e+04</td>
+      <td>106246.611737</td>
+      <td>-2.801000e+03</td>
+      <td>-1.247000e+03</td>
+      <td>-3.640000e+02</td>
+      <td>1.260000e+02</td>
+      <td>3.652430e+05</td>
+    </tr>
+    <tr>
+      <th>DAYS_LAST_DUE</th>
+      <td>422722.0</td>
+      <td>7.644247e+04</td>
+      <td>149550.286454</td>
+      <td>-2.889000e+03</td>
+      <td>-1.318000e+03</td>
+      <td>-5.390000e+02</td>
+      <td>-7.400000e+01</td>
+      <td>3.652430e+05</td>
+    </tr>
+    <tr>
+      <th>DAYS_TERMINATION</th>
+      <td>422722.0</td>
+      <td>8.178176e+04</td>
+      <td>153167.552180</td>
+      <td>-2.874000e+03</td>
+      <td>-1.274000e+03</td>
+      <td>-5.010000e+02</td>
+      <td>-4.500000e+01</td>
+      <td>3.652430e+05</td>
+    </tr>
+    <tr>
+      <th>NFLAG_INSURED_ON_APPROVAL</th>
+      <td>422722.0</td>
+      <td>3.303116e-01</td>
+      <td>0.470326</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>0.000000e+00</td>
+      <td>1.000000e+00</td>
+      <td>1.000000e+00</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+    <div class="colab-df-buttons">
+
+  <div class="colab-df-container">
+    <button class="colab-df-convert" onclick="convertToInteractive('df-e851d08d-0a63-4f2e-b4d4-ccf85928aff5')"
+            title="Convert this dataframe to an interactive table."
+            style="display:none;">
+
+  <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960">
+    <path d="M120-120v-720h720v720H120Zm60-500h600v-160H180v160Zm220 220h160v-160H400v160Zm0 220h160v-160H400v160ZM180-400h160v-160H180v160Zm440 0h160v-160H620v160ZM180-180h160v-160H180v160Zm440 0h160v-160H620v160Z"/>
+  </svg>
+    </button>
+
+  <style>
+    .colab-df-container {
+      display:flex;
+      gap: 12px;
+    }
+
+    .colab-df-convert {
+      background-color: #E8F0FE;
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      display: none;
+      fill: #1967D2;
+      height: 32px;
+      padding: 0 0 0 0;
+      width: 32px;
+    }
+
+    .colab-df-convert:hover {
+      background-color: #E2EBFA;
+      box-shadow: 0px 1px 2px rgba(60, 64, 67, 0.3), 0px 1px 3px 1px rgba(60, 64, 67, 0.15);
+      fill: #174EA6;
+    }
+
+    .colab-df-buttons div {
+      margin-bottom: 4px;
+    }
+
+    [theme=dark] .colab-df-convert {
+      background-color: #3B4455;
+      fill: #D2E3FC;
+    }
+
+    [theme=dark] .colab-df-convert:hover {
+      background-color: #434B5C;
+      box-shadow: 0px 1px 3px 1px rgba(0, 0, 0, 0.15);
+      filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.3));
+      fill: #FFFFFF;
+    }
+  </style>
+
+    <script>
+      const buttonEl =
+        document.querySelector('#df-e851d08d-0a63-4f2e-b4d4-ccf85928aff5 button.colab-df-convert');
+      buttonEl.style.display =
+        google.colab.kernel.accessAllowed ? 'block' : 'none';
+
+      async function convertToInteractive(key) {
+        const element = document.querySelector('#df-e851d08d-0a63-4f2e-b4d4-ccf85928aff5');
+        const dataTable =
+          await google.colab.kernel.invokeFunction('convertToInteractive',
+                                                    [key], {});
+        if (!dataTable) return;
+
+        const docLinkHtml = 'Like what you see? Visit the ' +
+          '<a target="_blank" href=https://colab.research.google.com/notebooks/data_table.ipynb>data table notebook</a>'
+          + ' to learn more about interactive tables.';
+        element.innerHTML = '';
+        dataTable['output_type'] = 'display_data';
+        await google.colab.output.renderOutput(dataTable, element);
+        const docLink = document.createElement('div');
+        docLink.innerHTML = docLinkHtml;
+        element.appendChild(docLink);
+      }
+    </script>
+  </div>
+
+
+    </div>
+  </div>
